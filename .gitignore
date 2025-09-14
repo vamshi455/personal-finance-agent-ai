@@ -1,0 +1,11 @@
+finance_env/
+.env
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.db
+.DS_Store
+.vscode/
+*.log
