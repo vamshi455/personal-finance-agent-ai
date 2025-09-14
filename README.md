@@ -1,4 +1,6 @@
 The app should now work! Here's what you'll see:
+
+
 🎯 What This Streamlit App Does:
 1. 🏠 Welcome Page
 
